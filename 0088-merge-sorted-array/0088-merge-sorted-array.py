@@ -1,24 +1,28 @@
-class Solution:
-    def merge(self, nums1: List[int], m: int, nums2: List[int], n: int) -> None:
+class Solution(object):
+    def merge(self, nums1, m, nums2, n):
         """
-        Do not return anything, modify nums1 in-place instead.
+        :type nums1: List[int]
+        :type m: int
+        :type nums2: List[int]
+        :type n: int
+        :rtype: None Do not return anything, modify nums1 in-place instead.
         """
-        x ,y = m-1, n-1
+        # TIme: O(n), Space: O(1)
+        x, y = m-1, n-1
 
-        for z in range(m+n-1, -1, -1):
-            if x < 0:
+        for z in range(m+n-1, -1, -1):   
+            if x < 0: # x is exhausted: traversing backwards        thrunums1
                 nums1[z] = nums2[y]
                 y -= 1
-            
+
             elif y < 0:
                 break
 
+
             elif nums1[x] > nums2[y]:
                 nums1[z] = nums1[x]
-                x -= 1
-            
+                x -= 1 
             else:
                 nums1[z] = nums2[y]
                 y -= 1
-        
-        return nums1
+            
