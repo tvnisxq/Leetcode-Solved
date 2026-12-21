@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0482-license-key-formatting](https://github.com/tvnisxq/Leetcode-Solved/tree/master/0482-license-key-formatting) |
 | [0782-jewels-and-stones](https://github.com/tvnisxq/Leetcode-Solved/tree/master/0782-jewels-and-stones) |
 | [0957-minimum-add-to-make-parentheses-valid](https://github.com/tvnisxq/Leetcode-Solved/tree/master/0957-minimum-add-to-make-parentheses-valid) |
+| [1071-greatest-common-divisor-of-strings](https://github.com/tvnisxq/Leetcode-Solved/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1297-maximum-number-of-balloons](https://github.com/tvnisxq/Leetcode-Solved/tree/master/1297-maximum-number-of-balloons) |
 | [1894-merge-strings-alternately](https://github.com/tvnisxq/Leetcode-Solved/tree/master/1894-merge-strings-alternately) |
 | [3312-number-of-changing-keys](https://github.com/tvnisxq/Leetcode-Solved/tree/master/3312-number-of-changing-keys) |
@@ -246,6 +247,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0509-fibonacci-number](https://github.com/tvnisxq/Leetcode-Solved/tree/master/0509-fibonacci-number) |
 | [0973-k-closest-points-to-origin](https://github.com/tvnisxq/Leetcode-Solved/tree/master/0973-k-closest-points-to-origin) |
 | [1013-fibonacci-number](https://github.com/tvnisxq/Leetcode-Solved/tree/master/1013-fibonacci-number) |
+| [1071-greatest-common-divisor-of-strings](https://github.com/tvnisxq/Leetcode-Solved/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1426-find-n-unique-integers-sum-up-to-zero](https://github.com/tvnisxq/Leetcode-Solved/tree/master/1426-find-n-unique-integers-sum-up-to-zero) |
 | [1440-convert-integer-to-the-sum-of-two-no-zero-integers](https://github.com/tvnisxq/Leetcode-Solved/tree/master/1440-convert-integer-to-the-sum-of-two-no-zero-integers) |
 | [1642-water-bottles](https://github.com/tvnisxq/Leetcode-Solved/tree/master/1642-water-bottles) |
@@ -513,4 +515,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/tvnisxq/Leetcode-Solved/tree/master/0069-sqrtx) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1071-greatest-common-divisor-of-strings](https://github.com/tvnisxq/Leetcode-Solved/tree/master/1071-greatest-common-divisor-of-strings) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1071-greatest-common-divisor-of-strings](https://github.com/tvnisxq/Leetcode-Solved/tree/master/1071-greatest-common-divisor-of-strings) |
 <!---LeetCode Topics End-->
