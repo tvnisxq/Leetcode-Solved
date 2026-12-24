@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0957-minimum-add-to-make-parentheses-valid](https://github.com/tvnisxq/Leetcode-Solved/tree/master/0957-minimum-add-to-make-parentheses-valid) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/tvnisxq/Leetcode-Solved/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1297-maximum-number-of-balloons](https://github.com/tvnisxq/Leetcode-Solved/tree/master/1297-maximum-number-of-balloons) |
+| [1768-merge-strings-alternately](https://github.com/tvnisxq/Leetcode-Solved/tree/master/1768-merge-strings-alternately) |
 | [1894-merge-strings-alternately](https://github.com/tvnisxq/Leetcode-Solved/tree/master/1894-merge-strings-alternately) |
 | [3312-number-of-changing-keys](https://github.com/tvnisxq/Leetcode-Solved/tree/master/3312-number-of-changing-keys) |
 ## Counting
@@ -215,6 +216,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/tvnisxq/Leetcode-Solved/tree/master/0344-reverse-string) |
 | [0392-is-subsequence](https://github.com/tvnisxq/Leetcode-Solved/tree/master/0392-is-subsequence) |
 | [1019-squares-of-a-sorted-array](https://github.com/tvnisxq/Leetcode-Solved/tree/master/1019-squares-of-a-sorted-array) |
+| [1768-merge-strings-alternately](https://github.com/tvnisxq/Leetcode-Solved/tree/master/1768-merge-strings-alternately) |
 | [1894-merge-strings-alternately](https://github.com/tvnisxq/Leetcode-Solved/tree/master/1894-merge-strings-alternately) |
 | [2392-successful-pairs-of-spells-and-potions](https://github.com/tvnisxq/Leetcode-Solved/tree/master/2392-successful-pairs-of-spells-and-potions) |
 | [3437-maximum-total-damage-with-spell-casting](https://github.com/tvnisxq/Leetcode-Solved/tree/master/3437-maximum-total-damage-with-spell-casting) |
