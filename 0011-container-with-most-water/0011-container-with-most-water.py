@@ -9,13 +9,14 @@ class Solution(object):
 
         while l <= r:
             curr_height = min(height[l], height[r])
-            width = r - l
+            width = r-l
             area = curr_height * width
             max_area = max(max_area, area)
 
+
             if height[l] < height[r]:
                 l += 1
+
             else:
                 r -= 1
-
-        return max_area  
+        return max_area
