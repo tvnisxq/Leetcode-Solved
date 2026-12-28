@@ -5,7 +5,5 @@ class Solution(object):
         :type extraCandies: int
         :rtype: List[bool]
         """
-        maxCandies = max(candies)
-        # current candies + the extra candies must be more than or equal to
-        # maxCandies
-        return [(currNum + extraCandies >= maxCandies) for currNum in candies]
+        max_candies = max(candies)
+        return [(currNum + extraCandies >= max_candies) for currNum in candies]
